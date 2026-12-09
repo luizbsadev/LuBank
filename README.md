@@ -65,16 +65,8 @@ As decisões completas ficam registradas em [`docs/adr`](docs/adr).
 
 - Java 21
 - Docker e Docker Compose
-- Maven (ou use o wrapper `./mvnw`)
+- Maven 
 
-
-## 🧪 Testes
-
-```bash
-./mvnw test
-```
-
-Os testes de integração usam **Testcontainers** (é preciso ter o Docker rodando) e cobrem, entre outros, saldo insuficiente, saques concorrentes e idempotência de transferências.
 
 ## 🗺️ Roadmap
 
